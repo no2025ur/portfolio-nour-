@@ -1,97 +1,218 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset ='UTF-8'>
-    <meta http-equiv="x-UA-comatible " content="IE-edge ">
-    <meta name="viewport" content ='width-device-width,initial-scale-1.0'>
-    <title>portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Nour Elhouda Garma</title>
 
+  
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="style.css">
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 </head>
 <body>
-    <header class="header">
-        <a href="#" class="logo">portfolio</a>
+  <header class="header">
+    <a href="#" class="logo">NourPortfolio</a>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-        <nav class="navbar">
-            <a href="#" style="--i:1" class="active"> home</a>
-            <a href="#" style="--i:2">about</a>
-            <a href="#" style="--i:3">skill</a>
-            <a href="#" style="--i:4">portfolio</a>
-            <a href="#" style="--i:5">contact</a>
-        </nav>
-    </header>
-    <section class="home">
-        <div class="home-content">
-            <h3>hello,it's me </h3>
-            <h2>Nour Elhouda Garma</h2>
-            <h1>and I'm  <span class='text'></span></h1>
-            <p>engineering student at SUP'COM, specializing in the field of networks and information systems</p>
-            <div class="home-image"></div>
-        <div class="home-sci">
-            <a href="#" style="--i:6"><i class='bx bxl-facebook'></i></a>
-            <a href="#" style="--i:7"><i class='bx bxl-instagram'></i></a>
-            <a href="#" style="--i:8"><i class='bx bxl-whatsapp'></i></a>
-            <a href="#" style="--i:9"><i class='bx bxl-tiktok'></i></a>
+  <!-- HOME -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h3>Hello, it's me</h3>
+      <h1>Nour Elhouda Garma</h1>
+      <h2>and I'm <span class="typed-text"></span></h2>
+      <p>Engineering student at SUP'COM — Networks & Information Systems. Passionate about networking, web development and practical projects.</p>
 
-         </div>
-         <a href="#" class="btn-box"> MORE ABOUT ME </a>
+      <div class="home-actions">
+        <a href="#about" class="btn btn-primary">More about me</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+      </div>
+
+      <div class="socials">
+        <a aria-label="facebook" href="#"><i class='bx bxl-facebook'></i></a>
+        <a aria-label="instagram" href="#"><i class='bx bxl-instagram'></i></a>
+        <a aria-label="whatsapp" href="#"><i class='bx bxl-whatsapp'></i></a>
+        <a aria-label="tiktok" href="#"><i class='bx bxl-tiktok'></i></a>
+      </div>
+    </div>
+
+    <div class="home-image">
+      <img src="images/hero-bg.jpg" alt="Nour Elhouda Garma">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="about-img">
+      <img src="images/hero-bg.jpg" alt="portrait Nour">
+    </div>
+
+    <div class="about-text">
+      <h2>ABOUT <span>ME</span></h2>
+
+      <h4>Engineering Student · Networks & Information Systems</h4>
+
+      <p>
+        Bonjour — je m'appelle <strong>Nour Elhouda Garma</strong>. Je suis étudiante en ingénierie à SUP'COM à Tunis, spécialisée dans
+        les réseaux et les systèmes d'information. J'aime résoudre des problèmes concrets : conception d'architectures réseau,
+        développement frontend léger et automatisation de tâches réseaux.
+      </p>
+
+      <p>
+        ⚡ Projets récents : <em>monitoring d'un réseau local</em>, <em>site portfolio réactif</em>, et mini-projets Python pour l'analyse de logs.
+        J'apprécie travailler en équipe, apprendre de nouvelles technologies et livrer des solutions propres et documentées.
+      </p>
+
+      <ul class="about-list">
+        <li><strong>Formation :</strong> SUP'COM, cycle d’ingénieur</li>
+        <li><strong>Langues :</strong> Arabe, Français, Anglais</li>
+        <li><strong>Intérêts :</strong> Networking, Web, Automatisation, Cybersécurité (exploration)</li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary">Let's work together</a>
+    </div>
+  </section>
+
+  <!-- SERVICES  -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title">My <span>Services</span></h2>
+
+      <div class="services-list">
+        <div class="card">
+          <i class='bx bx-code'></i>
+          <h3>Web Development</h3>
+          <p>Sites responsives (HTML/CSS/JS) & petits projets fullstack.</p>
         </div>
-    </section>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <span class="home-imglover"></span>
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="images\hero-bg.jpg">
-        </div>
-        <div class="about-text">
-            <h2>ABOUT <spam >ME </spam> </h2>
-            <h4>Engineering Student</h4>
-            <p>I am a student at SUP’COM (Higher School of Communication of Tunis), pursuing my engineering studies in the field of information and communication technologies. I am passionate about computer science, networks, and innovation, and I continuously seek to strengthen my technical and analytical skills through academic projects and personal initiatives. My portfolio reflects my curiosity, creativity, and commitment to developing efficient and impactful technological solutions</p>
-            <a href="#" class="btn-box">MORE ABOUT ME</a>
-        </div>
-    </section>  
 
-    <section>
-        <div class="services" id="services">
-            <div class="container">           
-                 <h1 class="sub-title">My<span> Services</span></h1>
-                 <div class="services-list">
-                    <div>
-                        <i class="bx bx-crop"style="color: brown"></i>
-                        <h2>Web Development</h2>
-                        <p>Designing and developing responsive websites using HTML, CSS, JavaScript, and modern frameworks</p>
-                        <a href="#" class="read">learn more </a>        
-                    </div>
-                <div>
-                    <i class='bx bxl-apple' style="color: brown"></i>
-                    <h2>UI/UX Design</h2>
-                    <p>Creating simple and user-friendly interface designs for web or mobile apps</p>
-                    <a href="#" class="read" >learn more</a>
-                </div>
-                <div>
-                    <i class="bx bxs-network-chart" style="color: brown"></i>
-                    <h2>Network Configuration</h2>
-                    <p>Setting up and managing basic computer networks and communication systems</p>
-                    <a href="#" class="read" >learn more </a>    
-                </div></div>
+        <div class="card">
+          <i class='bx bx-brush'></i>
+          <h3>UI/UX Design</h3>
+          <p>Design simple, ergonomique et mobile-first.</p>
+        </div>
 
+        <div class="card">
+          <i class='bx bx-network-chart'></i>
+          <h3>Network Configuration</h3>
+          <p>Configuration et dépannage de réseaux locaux & documentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">My <span>Skills</span></h2>
+
+      <div class="skills-grid">
+        
+        <div class="technical">
+          <div class="skill-row">
+            <i class='bx bxl-html5 skill-icon'></i>
+            <div class="skill-info">
+              <div class="skill-name">HTML</div>
+              <div class="progress" data-percent="95"><span></span></div>
             </div>
-        </div>
-    </section>
-    <h1 class="sub-titles"> My <span>Skills</span></h1>
-    <section>
-        <div class="container1" id="skills">
-            <h1 class="heading">Technical Skills</h1>
-            <div class="technical-bars">
-                <div class="bar">
-                    <div class="info">
-                        <span>HTML</span>
-                    </div>
-                </div class=progress-line html>
+          </div>
+
+          <div class="skill-row">
+            <i class='bx bxl-css3 skill-icon'></i>
+            <div class="skill-info">
+              <div class="skill-name">CSS</div>
+              <div class="progress" data-percent="85"><span></span></div>
             </div>
+          </div>
+
+          <div class="skill-row">
+            <i class='bx bxl-javascript skill-icon'></i>
+            <div class="skill-info">
+              <div class="skill-name">JavaScript</div>
+              <div class="progress" data-percent="60"><span></span></div>
+            </div>
+          </div>
+
+          <div class="skill-row">
+            <i class='bx bxl-python skill-icon'></i>
+            <div class="skill-info">
+              <div class="skill-name">Python</div>
+              <div class="progress" data-percent="85"><span></span></div>
+            </div>
+          </div>
+
+          <div class="skill-row">
+            <i class='bx bxl-react skill-icon'></i>
+            <div class="skill-info">
+              <div class="skill-name">React</div>
+              <div class="progress" data-percent="40"><span></span></div>
+            </div>
+          </div>
         </div>
-    </section>
-    <script src="main.js"></script>
+
+     
+        <div class="professional">
+          <div class="radial" data-percent="90">
+            <svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40"/></svg>
+            <div class="radial-center"><div class="radial-value">90%</div><div class="radial-label">Creativity</div></div>
+          </div>
+
+          <div class="radial" data-percent="80">
+            <svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40"/></svg>
+            <div class="radial-center"><div class="radial-value">80%</div><div class="radial-label">Problem Solving</div></div>
+          </div>
+
+          <div class="radial" data-percent="85">
+            <svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40"/></svg>
+            <div class="radial-center"><div class="radial-value">85%</div><div class="radial-label">Communication</div></div>
+          </div>
+
+          <div class="radial" data-percent="60">
+            <svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40"/></svg>
+            <div class="radial-center"><div class="radial-value">60%</div><div class="radial-label">Team Work</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2 class="section-title">Latest <span>Project</span></h2>
+      <p style="text-align:center; color:#6b0062">Stay Tuned</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+
+      <form id="contactForm">
+        <div class="inputs">
+          <input type="text" name="name" placeholder="Full name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+        </div>
+        <input type="text" name="subject" placeholder="Subject">
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+ 
+  <script src="main.js"></script>
 </body>
 </html>
